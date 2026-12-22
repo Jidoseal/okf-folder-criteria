@@ -52,7 +52,7 @@ This is not a Google document. It is not an ISO standard. JidoSeal holds no ISO 
 
 Pick a folder, scan it, and compare the result with these rules.
 
-**On the release date of v1.1.0, no released JidoSeal tool applies these rules yet.** The browser Self-Check at jidoseal.com and the JidoSeal command line version 0.2.0 apply [v1.0.0](CRITERIA.md). The change log will record when each tool applies v1.1.0. Until then, apply these rules by hand (section 6), or cite v1.0.0.
+**Check which version your tool applied.** A scan result under v1.0.0 or later names the criteria version it applied. The [change log](CHANGELOG.md) records when each JidoSeal tool began to apply v1.1.0. Command line version 0.2.0 and earlier do not. If your tool applies an earlier version, apply these rules by hand (section 6), or cite [v1.0.0](CRITERIA.md).
 
 ## 4. Scope and parsing rules
 
@@ -233,7 +233,7 @@ F2 to F5, G1 to G4 and V1 to V6 go beyond OKF. OKF requires no document field ex
 
 ## 8. Where the two scan paths differ
 
-These are differences in how the two paths read a folder. They apply to the v1.0.0 tools in use on the release date, and to JidoSeal's code for v1.1.0 on that date, which is not released. The effects on OKF versions are those under v1.1.0. Under v1.0.0, a broken block gives the file grade `none`. These differences are not extra rules. Compare like with like, and name the path in the evidence.
+These are differences in how the two paths read a folder. They apply to the JidoSeal tools that apply v1.0.0, and to the first tools that apply v1.1.0. The effects on OKF versions are those under v1.1.0. Under v1.0.0, a broken block gives the file grade `none`. These differences are not extra rules. Compare like with like, and name the path in the evidence.
 
 The two paths agree on `index.md` and `log.md`, on dot-files and dot-folders, and on `.jidoseal/config.yaml` excludes. They agree on most malformed YAML: `type: [unclosed` is a broken block on both paths. The table lists the cases we know where they do not agree. Some of these cases can change the OKF versions a folder passes: a broken block fails both, and a skipped folder is not checked at all.
 
@@ -242,7 +242,7 @@ The two paths agree on `index.md` and `log.md`, on dot-files and dot-folders, an
 | Folders `node_modules`, `.git`, `.github`, `.next`, `dist`, `build`, `extensions`, `venv`, `.venv`, `virtualenv`, `site-packages`, `__pycache__`, `.openclaw`, and `docs/plugins`, `docs/providers`, `docs/reference` | Read, unless a dot-folder or excluded | Skipped |
 | Fingerprint of a file with a byte order mark | Hashes raw bytes | Hashes the decoded text, so the root can differ |
 | Frontmatter written with an explicit key (`? type`) or as one flow mapping (`{type: note}`) | Parses | Refused as a broken block, so the folder passes neither OKF version |
-| An unquoted date in frontmatter that is not a real date (`reviewed_at: 2026-02-31`) | Version 0.2.0 stops the whole scan with an error. JidoSeal's code for v1.1.0 reads it as text, as the browser does | Read as text. The field is populated, and the value is not an ISO date |
+| An unquoted date in frontmatter that is not a real date (`reviewed_at: 2026-02-31`) | Version 0.2.0 stops the whole scan with an error. The first version that applies v1.1.0 reads it as text, as the browser does | Read as text. The field is populated, and the value is not an ISO date |
 | Patterns in `machine_extra_excludes` | Python regular expressions | JavaScript regular expressions. Python-only syntax such as `\A`, `\Z` and `(?P` is refused. `\w`, `\d` and `\b` read only ASCII, so a file name with other characters can match differently |
 | Record of `.jidoseal/config.yaml` | sha256 written to the manifest | sha256 shown on the results screen, and stored in JidoSeal's record of a certificate bought from the browser. The public certificate page does not show it |
 

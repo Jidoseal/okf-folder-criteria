@@ -26,7 +26,7 @@ Pick a folder, scan it, and compare the result with these rules. Or apply the ru
 
 **This is not full OKF validation.** OKF Certified covers the section 11 rules of OKF v0.2 and v0.3 only. See [section 7](CRITERIA-1.1.0.md#7-the-okf-check).
 
-On the release date of 1.1.0, no released JidoSeal tool applies it yet: the browser Self-Check and the command line apply 1.0.0. See [section 3](CRITERIA-1.1.0.md#3-how-to-run-the-check).
+A scan result under 1.0.0 or later names the criteria version it applied. The [change log](CHANGELOG.md) records when each JidoSeal tool began to apply 1.1.0. Command line version 0.2.0 and earlier do not. See [section 3](CRITERIA-1.1.0.md#3-how-to-run-the-check).
 
 | File | What it is |
 |---|---|

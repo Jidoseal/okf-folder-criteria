@@ -27,7 +27,7 @@ The check now covers two OKF versions, v0.2 and v0.3, and grades only the files 
 - Rule P1 now says that spaces or tabs may follow `---`. The tools already read it this way.
 - Section 8 adds a difference between the two scan paths: an unquoted date that is not a real date stops a scan with command line 0.2.0. The browser reads it as text. The section no longer says that both paths agree on all malformed YAML.
 - New files: `CRITERIA-1.1.0.md`, `schema/evidence-1.1.schema.json` (accepts `criteria_version` 1.1.0), `examples/expected-1.1.json` and the folder `examples/notes`. Version 1.1.0 uses the 1.0 frontmatter schema, because the fields did not change.
-- **No released tool applies v1.1.0 on its release date.** This log will record when each tool applies it.
+- **When the tools began to apply v1.1.0:** the browser Self-Check on SWITCH-ON-DATE, Pacific time. Command line version 0.2.0 and earlier do not apply it. This log will record when a later command line version does.
 - **When the tools began to apply v1.0.0:** the browser Self-Check on 2026-11-21, and the command line from version 0.2.0, released on 2026-11-21. Both dates are Pacific time. Command line 0.2.0 keeps the v0.9.2 rules behind `--criteria 0.9.2`.
 
 ## 1.0.0, 2026-11-21

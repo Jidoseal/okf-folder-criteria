@@ -1,6 +1,6 @@
 {
   "criteria_version": "1.1.0",
-  "note": "Expected results under CRITERIA-1.1.0.md, dated 2026-12-22. The OKF versions, grades, coverage and scores were computed with JidoSeal's v1.1.0 code, which is not released on that date, and checked against the document. No released JidoSeal tool applies v1.1.0 on that date. A file grade of none means the file is not graded. No folder here meets an OKF version, because each has fewer than 25 graded files. Coverage and score use every in-scope file. Roots follow the R1 method.",
+  "note": "Expected results under CRITERIA-1.1.0.md, dated 2026-12-22. The OKF versions, grades, coverage and scores were computed with JidoSeal's v1.1.0 code before its release, and checked against the document. A file grade of none means the file is not graded. No folder here meets an OKF version, because each has fewer than 25 graded files. Coverage and score use every in-scope file. Roots follow the R1 method.",
   "folders": {
     "examples/conforming": {
       "both_paths": {
