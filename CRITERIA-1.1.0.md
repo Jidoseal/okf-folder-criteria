@@ -242,7 +242,7 @@ The two paths agree on `index.md` and `log.md`, on dot-files and dot-folders, an
 | Folders `node_modules`, `.git`, `.github`, `.next`, `dist`, `build`, `extensions`, `venv`, `.venv`, `virtualenv`, `site-packages`, `__pycache__`, `.openclaw`, and `docs/plugins`, `docs/providers`, `docs/reference` | Read, unless a dot-folder or excluded | Skipped |
 | Fingerprint of a file with a byte order mark | Hashes raw bytes | Hashes the decoded text, so the root can differ |
 | Frontmatter written with an explicit key (`? type`) or as one flow mapping (`{type: note}`) | Parses | Refused as a broken block, so the folder passes neither OKF version |
-| An unquoted date in frontmatter that is not a real date (`reviewed_at: 2026-02-31`) | Refused as a broken block, so the folder passes neither OKF version | Parses. The file is graded if it has a `type` |
+| An unquoted date in frontmatter that is not a real date (`reviewed_at: 2026-02-31`) | Version 0.2.0 stops the whole scan with an error. JidoSeal's code for v1.1.0 reads it as text, as the browser does | Read as text. The field is populated, and the value is not an ISO date |
 | Patterns in `machine_extra_excludes` | Python regular expressions | JavaScript regular expressions. Python-only syntax such as `\A`, `\Z` and `(?P` is refused. `\w`, `\d` and `\b` read only ASCII, so a file name with other characters can match differently |
 | Record of `.jidoseal/config.yaml` | sha256 written to the manifest | sha256 shown on the results screen, and stored in JidoSeal's record of a certificate bought from the browser. The public certificate page does not show it |
 
