@@ -52,7 +52,7 @@ This is not a Google document. It is not an ISO standard. JidoSeal holds no ISO 
 
 Pick a folder, scan it, and compare the result with these rules.
 
-**Check which version your tool applied.** A scan result under v1.0.0 or later names the criteria version it applied. The [change log](CHANGELOG.md) records when each JidoSeal tool began to apply v1.1.0. Command line version 0.2.0 and earlier do not. If your tool applies an earlier version, apply these rules by hand (section 6), or cite [v1.0.0](CRITERIA.md).
+**Check which version your tool applied.** A scan result under v1.0.0 or later names the criteria version it applied. The [change log](CHANGELOG.md) records when each JidoSeal tool began to apply v1.1.0. Command line version 0.2.0 and earlier do not. If your tool applied an earlier version, cite the version it applied, or apply these rules by hand (section 6).
 
 ## 4. Scope and parsing rules
 
