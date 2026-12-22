@@ -1,0 +1,175 @@
+{
+  "criteria_version": "1.1.0",
+  "note": "Expected results under CRITERIA-1.1.0.md, dated 2026-12-22. The OKF versions, grades, coverage and scores were computed with JidoSeal's v1.1.0 code, which is not released on that date, and checked against the document. No released JidoSeal tool applies v1.1.0 on that date. A file grade of none means the file is not graded. No folder here meets an OKF version, because each has fewer than 25 graded files. Coverage and score use every in-scope file. Roots follow the R1 method.",
+  "folders": {
+    "examples/conforming": {
+      "both_paths": {
+        "okf_versions": {
+          "passes_rules_of": [
+            "0.2",
+            "0.3"
+          ],
+          "meets": [],
+          "fails": {
+            "0.2": {},
+            "0.3": {}
+          },
+          "graded_files": 2,
+          "files_not_graded": 0
+        },
+        "grade": "bronze",
+        "coverage": {
+          "okf-certified": 100.0,
+          "bronze": 100.0,
+          "silver": 50.0,
+          "gold": 0.0
+        },
+        "score": 63,
+        "root": "87e577d6a6ef3608a506053c2d64657358fb0be22c870b2df487e04e27e3fb52",
+        "conforms": "yes, if the evidence also records R1, R2 and R3"
+      },
+      "files": {
+        "policy.md": "bronze",
+        "runbook.md": "silver"
+      }
+    },
+    "examples/mixed": {
+      "command_line": {
+        "okf_versions": {
+          "passes_rules_of": [],
+          "meets": [],
+          "fails": {
+            "0.2": {
+              "O1": [
+                "dist/skipped-by-browser.md",
+                "notes/none-malformed.md",
+                "notes/none-no-frontmatter.md"
+              ],
+              "O2": [
+                "dist/skipped-by-browser.md",
+                "notes/none-malformed.md",
+                "notes/none-no-frontmatter.md"
+              ]
+            },
+            "0.3": {
+              "N1": [
+                "notes/none-malformed.md"
+              ]
+            }
+          },
+          "graded_files": 7,
+          "files_not_graded": 3
+        },
+        "grade": "none",
+        "file_count": 10,
+        "coverage": {
+          "okf-certified": 70.0,
+          "bronze": 50.0,
+          "silver": 20.0,
+          "gold": 0.0
+        },
+        "score": 35,
+        "root": "7491d7386b0d3462c0479b65549f0daf38cdbd950806e9a9a3781dc7df4e9bc7",
+        "files": {
+          "bronze-blank-owner.md": "okf-certified",
+          "bronze.md": "okf-certified",
+          "dist/skipped-by-browser.md": "none",
+          "gold-past-review.md": "silver",
+          "gold.md": "silver",
+          "notes/none-malformed.md": "none",
+          "notes/none-no-frontmatter.md": "none",
+          "silver-aliases.md": "bronze",
+          "silver-bom.md": "bronze",
+          "silver.md": "bronze"
+        }
+      },
+      "browser": {
+        "okf_versions": {
+          "passes_rules_of": [],
+          "meets": [],
+          "fails": {
+            "0.2": {
+              "O1": [
+                "notes/none-malformed.md",
+                "notes/none-no-frontmatter.md"
+              ],
+              "O2": [
+                "notes/none-malformed.md",
+                "notes/none-no-frontmatter.md"
+              ]
+            },
+            "0.3": {
+              "N1": [
+                "notes/none-malformed.md"
+              ]
+            }
+          },
+          "graded_files": 7,
+          "files_not_graded": 2
+        },
+        "grade": "none",
+        "file_count": 9,
+        "coverage": {
+          "okf-certified": 77.8,
+          "bronze": 55.6,
+          "silver": 22.2,
+          "gold": 0.0
+        },
+        "score": 39,
+        "root_note": "Depends on the decoded text of silver-bom.md; not a raw-bytes root. Compare the command-line root.",
+        "files": {
+          "bronze-blank-owner.md": "okf-certified",
+          "bronze.md": "okf-certified",
+          "gold-past-review.md": "silver",
+          "gold.md": "silver",
+          "notes/none-malformed.md": "none",
+          "notes/none-no-frontmatter.md": "none",
+          "silver-aliases.md": "bronze",
+          "silver-bom.md": "bronze",
+          "silver.md": "bronze"
+        }
+      }
+    },
+    "examples/notes": {
+      "both_paths": {
+        "okf_versions": {
+          "passes_rules_of": [
+            "0.3"
+          ],
+          "meets": [],
+          "fails": {
+            "0.2": {
+              "O1": [
+                "plain-note.md"
+              ],
+              "O2": [
+                "plain-note.md"
+              ],
+              "O3": [
+                "index.md"
+              ]
+            },
+            "0.3": {}
+          },
+          "graded_files": 1,
+          "files_not_graded": 1
+        },
+        "grade": "bronze",
+        "file_count": 2,
+        "coverage": {
+          "okf-certified": 50.0,
+          "bronze": 50.0,
+          "silver": 0.0,
+          "gold": 0.0
+        },
+        "score": 25,
+        "root": "2a0e2c89d61408290ddf4b18b56483a84986f7408c8ff6476e1d76adbc3d7ec6",
+        "conforms": "yes, if the evidence also records R1, R2 and R3"
+      },
+      "files": {
+        "guide.md": "bronze",
+        "plain-note.md": "none"
+      }
+    }
+  }
+}

@@ -2,15 +2,33 @@
 type: changelog
 title: Change log
 description: What changed in the OKF Folder Criteria, by version.
-timestamp: 2026-11-21
+timestamp: 2026-12-22
 owner: JidoSeal
 status: draft
 review_policy: Reviewed at each version and at least every 12 months
-reviewed_at: 2026-11-21
-next_review_at: 2027-11-21
+reviewed_at: 2026-12-22
+next_review_at: 2027-12-22
 ---
 
 # Change log
+
+## 1.1.0, 2026-12-22
+
+The check now covers two OKF versions, v0.2 and v0.3, and grades only the files that carry OKF frontmatter with a `type`. The text is [CRITERIA-1.1.0.md](CRITERIA-1.1.0.md). Version 1.0.0 stays word for word in [CRITERIA.md](CRITERIA.md) and at its tag. A contract that names 1.0.0 keeps its meaning.
+
+- **Two OKF versions.** Every folder is tested against v0.2 and v0.3, and can meet one, both or neither. Rules N1, N2 and N3 are the OKF v0.3 section 11 rules. O1, O2 and O3 are still the v0.2 rules and did not change. The version a folder declares is not used.
+- **Graded files.** A file is graded only if its frontmatter parses and has a populated `type` (O1 and O2). A plain note gets no grade and does not lower the folder grade. In v1.0.0 it made the folder grade `none`.
+- **A broken block fails both versions.** This includes a plain note whose first line is `---` used as a horizontal rule.
+- **Folder grade** is the lowest grade of the graded files. It is `none` if neither version's rules pass or no file is graded.
+- **Conformity** needs the rules of at least one OKF version, Bronze on every graded file, and R1 to R3. A folder that conforms to v1.1.0 on OKF v0.3 only does not conform to v1.0.0.
+- **Certificates.** A JidoSeal certificate, free or paid, and a renewal under v1.1.0, needs at least 25 graded files. In v1.0.0 the 25 were in-scope files.
+- **Certificates issued under v1.0.0 stay as issued.** They are not graded again.
+- **Not changed:** scope rules, the fields of the four grades, coverage, score, the fingerprint, and R1 to R3. Coverage and score still use every in-scope file, so plain notes lower the score.
+- Rule P1 now says that spaces or tabs may follow `---`. The tools already read it this way.
+- Section 8 adds a difference between the two scan paths: an unquoted date that is not a real date. It no longer says that both paths agree on all malformed YAML.
+- New files: `CRITERIA-1.1.0.md`, `schema/evidence-1.1.schema.json` (accepts `criteria_version` 1.1.0), `examples/expected-1.1.json` and the folder `examples/notes`. Version 1.1.0 uses the 1.0 frontmatter schema, because the fields did not change.
+- **No released tool applies v1.1.0 on its release date.** This log will record when each tool applies it.
+- **When the tools began to apply v1.0.0:** the browser Self-Check on 2026-11-21, and the command line from version 0.2.0, released on 2026-11-21. Both dates are Pacific time. Command line 0.2.0 keeps the v0.9.2 rules behind `--criteria 0.9.2`.
 
 ## 1.0.0, 2026-11-21
 
